@@ -1,4 +1,4 @@
-const CACHE_NAME = "shift-v19";
+const CACHE_NAME = "shift-v20";
 const ASSETS = [
   "./",
   "./index.html",

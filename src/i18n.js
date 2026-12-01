@@ -156,25 +156,15 @@ const I18N = (() => {
         currentLang = "id";
       } else {
         currentLang = "en";
-      }
-    }
-
-    // 3. Optional async IP geo-lookup (silently refines without blocking game load)
-    if (typeof fetch !== "undefined") {
-      fetch("https://ipapi.co/json/")
-        .then(res => res.json())
-        .then(data => {
-          if (data && data.country_code) {
-            const country = data.country_code.toUpperCase();
-            if (country === "ID") {
-              setLang("id");
-            }
-            if (typeof PlayerProfile !== "undefined" && !PlayerProfile.hasCustomCountry()) {
-              PlayerProfile.setCountry(country, data.country_name);
-            }
+        if (typeof PlayerProfile !== "undefined" && !PlayerProfile.hasCustomCountry()) {
+          const region = navLang.split("-")[1];
+          if (region && region.length === 2) {
+            PlayerProfile.setCountry(region.toUpperCase());
+          } else {
+            PlayerProfile.setCountry("OTHER", "Global");
           }
-        })
-        .catch(() => {});
+        }
+      }
     }
   }
 

@@ -111,9 +111,16 @@ Papan peringkat (*Leaderboard / Hall of Fame*) berjalan secara lokal di browser 
 
 ## 🛠 Tech Stack
 - **Zero External Dependencies:** 100% Vanilla ES6 JavaScript + Canvas 2D API (`1920x1080` resolusi dasar dengan penyesuaian skala dinamis).
-- **Procedural Synthesizer Audio Engine:** Sintesis polifonik berbasis Web Audio API tanpa file audio MP3/WAV eksternal (progresi akor Lydian/Dorian, arpeggio senja, dan denyut ketegangan boss).
+- **Hybrid Audio Engine:** Kombinasi *procedural synthesizer* berbasis Web Audio API untuk efek suara (SFX) responsif serta trek musik latar atmosferik (MP3 lokal di `assets/audio/` untuk Day Realm, Night Realm, dan Boss Chase).
 - **PWA & Offline Capable:** Service Worker caching (`sw.js`), web app manifest (`manifest.json`), dan overlay orientasi landscape.
 - **Headless Solver:** `node tools/verify-levels.js` (atau `tools/verify-parallel.sh` di semua core) memainkan kode game yang asli dan membuktikan setiap level **bisa diselesaikan**, termasuk kejaran boss (posisi boss ikut disimulasikan). Tanpa `FAST=1`, solver juga memeriksa apakah level bisa diselesaikan **tanpa shift** (`noshift=CHEAT` = level hambar/bisa dicurangi) dan mencari jumlah shift minimum untuk jatah yang ketat.
+
+---
+
+## 🤖 AI Disclosure (Transparansi Penggunaan Generative AI)
+Sesuai dengan [itch.io Quality Guidelines](https://itch.io/docs/creators/quality-guidelines), proyek ini secara transparan menyatakan penggunaan alat Generative AI untuk sebagian aset kreatif:
+- **Aset Visual (AI-Assisted):** Ilustrasi latar belakang (*Day/Night Forest & Ruins*), 5 panel komik naratif (`comic_1..5.jpg`), serta sprite boss (`boss_colossus.png`) dibuat dengan bantuan generative AI lalu diproses ulang (*alpha matting*, kalibrasi animasi, dan *post-processing*) agar menyatu dengan game.
+- **Desain Game, Kode & Level (Handcrafted):** Seluruh mesin game, mekanik fisika dualitas, 50 desain level yang diverifikasi oleh solver, sistem UI/HUD, dan efek suara prosedural Web Audio dibuat secara mandiri.
 
 ---
 

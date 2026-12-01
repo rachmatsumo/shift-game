@@ -888,7 +888,7 @@ const tileSlideImg = { day: null, night: null };
 const moverPlatformImg = { day: null, night: null };
 const sawBladeImg = { day: null, night: null };
 const spikesImg = { floorDay: null, floorNight: null, ceiling: null };
-const ASSET_VER = "19";
+const ASSET_VER = "20";
 if (typeof Image !== "undefined") {
   [1, 2, 3, 4, 5].forEach(num => {
     const im = new Image(); im.src = `assets/comic_${num}.jpg?v=${ASSET_VER}`; comicImages.push(im);
