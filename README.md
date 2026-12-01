@@ -9,13 +9,14 @@
   <a href="https://itch.io/jam/game-off-2026"><img src="https://img.shields.io/badge/Game%20Off-2026-7c5cff?style=for-the-badge&labelColor=090614" alt="GitHub Game Off 2026" /></a>
 </p>
 
-<p align="center"><b><a href="https://shift.webkuy.com">&#127918; Coba langsung di browser: shift.webkuy.com</a></b> (desktop &amp; mobile landscape, tanpa instalasi)</p>
+<p align="center"><b><a href="https://shift.webkuy.com">&#127918; Play directly in your browser: shift.webkuy.com</a></b> (desktop &amp; mobile landscape, no installation required)</p>
 
-A handcrafted puzzle-platformer created for **[GitHub Game Off 2026](https://itch.io/jam/game-off-2026)** (Theme: **SHIFT**).
+A handcrafted 2D puzzle-platformer created for **[GitHub Game Off 2026](https://itch.io/jam/game-off-2026)** (Theme: **SHIFT**).
 
 > **Author & Creator:** [github.com/rachmatsumo](https://github.com/rachmatsumo)  
-> **Repository:** [github.com/rachmatsumo/shift-game](https://github.com/rachmatsumo)  
-> **Category:** 2D Puzzle-Platformer / Web Game  
+> **Repository:** [github.com/rachmatsumo/shift-game](https://github.com/rachmatsumo/shift-game)  
+> **Category:** 2D Puzzle-Platformer / HTML5 Web Game  
+> **Languages:** English & Indonesian (in-game toggle)  
 > **License:** MIT  
 
 ---
@@ -24,143 +25,140 @@ A handcrafted puzzle-platformer created for **[GitHub Game Off 2026](https://itc
 
 <table>
   <tr>
-    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/title.png" alt="Title screen" /></a><br /><sub><b>Title</b> - dunia terbelah antara siang dan malam</sub></td>
-    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/gameplay-night.png" alt="Night realm gameplay" /></a><br /><sub><b>Night Realm</b> - gravitasi rendah, waktu melambat, kumpulkan shard</sub></td>
+    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/title.png" alt="Title screen" /></a><br /><sub><b>Title Screen</b> — a world split between Day and Night</sub></td>
+    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/gameplay-night.png" alt="Night realm gameplay" /></a><br /><sub><b>Night Realm</b> — low gravity, slowed time, collect crystal shards</sub></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/boss-chase.png" alt="Boss chase" /></a><br /><sub><b>Boss Chase</b> - lari dan SHIFT sebelum sang raja menangkapmu</sub></td>
-    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/level-select.png" alt="Level select" /></a><br /><sub><b>50 Level</b> - dengan boss di setiap kelipatan 5</sub></td>
+    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/boss-chase.png" alt="Boss chase" /></a><br /><sub><b>Boss Chase</b> — run and SHIFT before the colossus catches you</sub></td>
+    <td width="50%"><a href="https://shift.webkuy.com"><img src="docs/level-select.png" alt="Level select" /></a><br /><sub><b>50 Handcrafted Levels</b> — with a boss encounter every 5th stage</sub></td>
   </tr>
 </table>
 
-> Screenshot dibuat otomatis dengan `NODE_PATH=$(npm root -g) node tools/screenshots.js` (puppeteer + Chrome).
+> Screenshots are captured automatically with `NODE_PATH=$(npm root -g) node tools/screenshots.js` (Puppeteer + Chrome).
 
 ---
 
-## 📖 Deskripsi Permainan (Game Description)
+## 📖 Game Description
 
-**SHIFT: The Twilight Weaver** adalah sebuah permainan *puzzle-platformer* 2D atmosferik yang mengeksplorasi tema **SHIFT** melalui dualitas realitas, gravitasi, dan sudut pandang.
+**SHIFT: The Twilight Weaver** is an atmospheric 2D puzzle-platformer that explores the theme **SHIFT** through the duality of reality, gravity, and perspective.
 
-Pemain mengendalikan **Sang Penenun Senja** (*The Twilight Weaver*), sosok pengembara bertudung dengan selendang sutra bercahaya yang melintasi 50 level teka-teki misterius. Di dunia ini, realitas terbelah menjadi dua dimensi yang beririsan: **Siang (*Day Realm*)** dan **Malam (*Night Realm*)**. Rintangan duri mematikan di siang hari dapat berubah menjadi jembatan kristal yang aman di malam hari, dan jurang tak berdasar dapat diseberangi berkat gravitasi rendah yang meringankan bobot langkah sang penenun.
+You play as **The Twilight Weaver**, a hooded wanderer with a glowing silk scarf traversing 50 mysterious puzzle stages. Here, reality is split into two overlapping dimensions: the **Day Realm** and the **Night Realm**. Deadly spikes by day become safe crystal bridges by night, and bottomless chasms can be crossed using the Night Realm's low gravity to glide across the void.
 
-### ✨ Fitur Unggulan
-1. **Mekanik Reality Shift**: Tekan `SHIFT` (atau tombol sentuh di HP) untuk menukar dimensi secara instan—membalik rintangan, membuka lorong rahasia, dan memindahkan balok runic.
-2. **Dualitas Fisika & Gravitasi**:
-   - **Siang (Day Realm):** Gravitasi normal, langkah mantap dan cepat untuk melewati platform dinamis.
-   - **Malam (Night Realm):** Gravitasi rendah (*low gravity*), lompatan melayang tinggi, dan perlambatan waktu yang anggun.
-3. **Balok Runic Geser (Movable Tracks)**: Rel platform ungu interaktif yang bergeser posisi setiap kali dimensi ditukar, menuntut strategi dan ketepatan timing.
-4. **50 Level Buatan Tangan & Pecahan Shard**: Kumpulkan seluruh pecahan kristal bercahaya (*Shards*) di setiap level untuk membuka Gerbang Runic menuju dimensi berikutnya.
-5. **Kejaran Boss di Setiap Kelipatan 5**: Sembilan boss (level 5-45) mengejar dari kiri dengan tentakel bermata yang hidup. Boss bergerak berirama: *berjalan, mundur sambil meraung (telegraf), lalu menerjang*. **Level 50 adalah raja terakhir, The Primordial Shadow**: 150 kolom, 4 shard wajib, dan boss yang makin ganas serta makin cepat hingga akhir.
-   - *Anti-curang:* level yang dibuka dengan tombol `U` (unlock all) adalah mode latihan dan tidak masuk papan skor.
-6. **Komik Naratif & Filosofis (5 Babak)**: Ilustrasi visual berkualitas tinggi yang menceritakan asal-usul perpecahan semesta dan makna mendalam dari "menggeser sudut pandang".
-7. **Papan Skor & Kustomisasi Gamer**: Hall of fame lokal dengan penyimpanan skor persisten (`localStorage`), pemilihan avatar, dan bendera negara.
-8. **Pengalaman Mobile & PWA Modern**: Responsif di smartphone mode landscape, kontrol jempol virtual yang ergonomis, gesture swipe untuk navigasi halaman & swipe back bawaan perangkat.
-
----
-
-## 🌟 Filosofi & Konsep ("What does it mean to SHIFT?")
-
-*Terkadang, solusi dari kebuntuan bukanlah memaksa maju, melainkan menggeser sudut pandang dan membiarkan diri melayang sejenak.*
-
-1. **Shift of Reality (Pergeseran Realitas & Sudut Pandang):**  
-   Tembok buntu atau bahaya mematikan di satu dimensi hanyalah ilusi ketiadaan di dimensi lainnya. Saat kita menghadapi jalan buntu dalam hidup, kita tidak perlu memaksakan diri—kita hanya perlu menggeser cara pandang (*shift perspective*).
-2. **Shift of Gravity & Time (Dualitas Beban Kehidupan):**  
-   - **Siang:** Mewakili aksi, keduniawian, gravitasi yang berat, dan langkah cepat.  
-   - **Malam:** Mewakili introspeksi, kelegaan tanpa bobot (*low gravity*), dan perlambatan waktu.  
-   Keduanya saling melengkapi; kita membutuhkan gravitasi siang untuk melangkah maju, dan membutuhkan kelegaan malam untuk melompat lebih tinggi.
-3. **The Shift Key (Integrasi Antarmuka):**  
-   Tombol keyboard yang biasanya hanya digunakan untuk membesarkan huruf kini menjadi tuas pembelah semesta: satu klik kecil untuk lompatan realitas yang besar.
+### ✨ Key Features
+1. **Reality Shift Mechanic**: Press `SHIFT` (or the on-screen touch button on mobile) to swap realms instantaneously—inverting hazards, opening hidden paths, and sliding runic blocks.
+2. **Duality of Physics & Time**:
+   - **Day Realm:** Standard gravity with crisp, brisk movement for navigating dynamic platforms.
+   - **Night Realm:** Low gravity, high floaty jumps, and a graceful slowing of time.
+3. **Movable Runic Tracks**: Interactive purple runic blocks that slide along tracks whenever you shift realms, rewarding timing and spatial planning.
+4. **50 Handcrafted Levels & Star Shards**: Gather every glowing crystal shard in a stage to unlock the Runic Gate to the next realm.
+5. **Boss Chases Every 5 Levels**: Nine looming bosses (Levels 5–45) pursue you from the left with living void tendrils and rhythmic attacks (*stalk, rear back & roar telegraph, then lunge*). **Level 50 features the final boss, The Primordial Shadow**: 150 columns long, 4 required shards, and a relentless accelerating chase to the end.
+   - *Fair play:* Levels unlocked with the `U` practice shortcut are marked as practice runs and excluded from leaderboard records.
+6. **5-Chapter Narrative & Philosophy Comic**: Illustrated story panels depicting the origin of the fractured cosmos and the deeper meaning of shifting perspective.
+7. **Local Hall of Fame & Gamer Profile**: Persistent browser-based leaderboard (`localStorage`) with All-Time and Per-Level tabs, customizable gamer name, avatar, and country badge.
+8. **Modern Mobile & PWA Experience**: Responsive landscape layout, adaptive virtual thumb controls, swipe gestures for level pagination, and offline PWA support.
 
 ---
 
-## 🎮 Kontrol Permainan
+## 🌟 Philosophy & Concept ("What does it mean to SHIFT?")
+
+*Sometimes, the way past a dead end isn't forcing your way through—it's shifting your perspective and letting yourself float for a moment.*
+
+1. **Shift of Reality & Perspective:**  
+   An impassable wall or lethal hazard in one realm is merely an illusion in the other. When facing an impasse, you don't always need more force—you need a different vantage point.
+2. **Shift of Gravity & Time:**  
+   - **Day:** Represents action, weight, momentum, and moving forward decisively.  
+   - **Night:** Represents reflection, weightlessness (*low gravity*), and slowing down.  
+   Both are essential: you need the weight of Day to stride ahead, and the lightness of Night to rise higher.
+3. **The Shift Key:**  
+   A familiar keyboard key normally used to capitalize letters becomes the lever that splits reality itself.
+
+---
+
+## 🎮 Controls
 
 ### Desktop Keyboard
-- `A` / `D` atau `◀` / `▶` : Bergerak ke Kiri / Kanan
-- `SPACE` / `W` / `▲` : Melompat (*Jump*)
-- `SHIFT` atau `E` / `K` : **SHIFT** (Tukar Dunia / Geser Rel Blok Ungu)
-- `P` atau `ESC` : Jeda Permainan (*Pause*)
-- `R` : Mengulang level secara cepat (*Quick Restart*)
-- `X` : Keluar ke Layar Utama (*Quit to Main Menu* - saat Pause)
-- `L` : Buka Layar Pilih Level (*Level Select*)
-- `H` : Buka Kisah & Komik Filosofi (*Lore*)
-- `B` : Buka Papan Skor (*Leaderboard*)
-- `T` : Ganti Bahasa (Indonesia / English)
-- `F` : Mode Layar Penuh (*Fullscreen Toggle*)
-- `M` : Mengaktifkan / Mematikan Audio (*Mute Toggle*)
+- `A` / `D` or `◀` / `▶` : Move Left / Right
+- `SPACE` / `W` / `▲` : Jump
+- `SHIFT` or `E` / `K` : **SHIFT** (Swap Realm / Slide Runic Blocks)
+- `P` or `ESC` : Pause Game
+- `R` : Quick Restart Level
+- `X` : Quit to Main Menu (while paused)
+- `L` : Open Level Select
+- `H` : Open Story & Philosophy Comic (Lore)
+- `B` : Open Leaderboard
+- `T` : Toggle Language (English / Indonesian)
+- `F` : Toggle Fullscreen
+- `M` : Mute / Unmute Audio
+- `▲` / `▼` + `ENTER` / `SPACE` : Navigate Main Menu & Pause Menu
 
 ### Mobile & Touch Devices (PWA Ready)
-- **Otomatis Adaptif:** Kontrol sentuh otomatis muncul pada perangkat HP/tablet dan tetap bersih/tersembunyi saat dimainkan di PC dengan keyboard.
-- **Jempol Kiri:** D-Pad navigasi horizontal (`◀` / `▶`).
-- **Jempol Kanan:** Tombol aksi bercahaya untuk `JUMP` dan `SHIFT`.
-- **Navigasi Gestur Sentuh:**
-  - **Swipe Horisontal (Level Select):** Geser layar ke kiri atau kanan untuk berganti halaman level (*Next / Prev Page*).
-  - **Swipe Back:** Usap tepi kiri layar ke kanan atau gunakan tombol Back ponsel untuk kembali ke menu sebelumnya tanpa keluar dari aplikasi.
-  - **Bar Navigasi Atas:** Akses cepat satu ketukan untuk Main Menu (`🏠`), Restart (`↺`), Fullscreen (`⛶`), dan Suara (`🔊`).
+- **Auto-Adaptive UI:** Touch controls appear automatically on touch devices and stay hidden on desktop.
+- **Left Thumb:** Horizontal movement D-Pad (`◀` / `▶`).
+- **Right Thumb:** Glowing `JUMP` and `SHIFT` action buttons.
+- **Touch Gestures & Top Bar:**
+  - **Horizontal Swipe (Level Select):** Swipe left/right to switch level pages.
+  - **Swipe Back:** Swipe from the left edge or use the device Back button to return to the previous menu.
+  - **Quick Utility Icons:** One-tap Pause, Home, Restart, Fullscreen, and Audio Mute.
 
 ---
 
 ## 🏆 Leaderboard System (`src/leaderboard.js`)
 
-Papan peringkat (*Leaderboard / Hall of Fame*) berjalan secara lokal di browser menggunakan modul [src/leaderboard.js](file:///var/www/html/shift-game/src/leaderboard.js):
-- **Pencatatan Persisten:** Menyimpan nama pemain, avatar pilihan, negara, level tertinggi, catatan waktu tercepat (*time*), jumlah kematian (*deaths*), dan perolehan bintang (*stars*) di `localStorage`.
-- **Skor Awal:** Dilengkapi entri awal untuk langsung menyajikan antarmuka papan skor yang hidup sejak pertama kali dimainkan.
-- **Akses Instan:** Tekan tombol `B` pada keyboard di menu utama atau tap menu *"Papan Skor / Leaderboard"*.
+The Hall of Fame runs locally in the browser via [src/leaderboard.js](file:///var/www/html/shift-game/src/leaderboard.js):
+- **Persistent Records:** Tracks player name, avatar, country, highest level reached, cumulative/per-level clear time, death count, and total stars in `localStorage`.
+- **Multi-Tab View:** Switch between **All-Time** rankings and **Per-Level** best records.
+- **Instant Access:** Press `B` on the main menu or select *Leaderboard*.
 
 ---
 
 ## 🛠 Tech Stack
-- **Zero External Dependencies:** 100% Vanilla ES6 JavaScript + Canvas 2D API (`1920x1080` resolusi dasar dengan penyesuaian skala dinamis).
-- **Hybrid Audio Engine:** Kombinasi *procedural synthesizer* berbasis Web Audio API untuk efek suara (SFX) responsif serta trek musik latar atmosferik (MP3 lokal di `assets/audio/` untuk Day Realm, Night Realm, dan Boss Chase).
-- **PWA & Offline Capable:** Service Worker caching (`sw.js`), web app manifest (`manifest.json`), dan overlay orientasi landscape.
-- **Headless Solver:** `node tools/verify-levels.js` (atau `tools/verify-parallel.sh` di semua core) memainkan kode game yang asli dan membuktikan setiap level **bisa diselesaikan**, termasuk kejaran boss (posisi boss ikut disimulasikan). Tanpa `FAST=1`, solver juga memeriksa apakah level bisa diselesaikan **tanpa shift** (`noshift=CHEAT` = level hambar/bisa dicurangi) dan mencari jumlah shift minimum untuk jatah yang ketat.
+- **Zero Runtime Dependencies:** 100% Vanilla ES6 JavaScript + HTML5 Canvas 2D API (`1920x1080` base resolution with dynamic scaling).
+- **Hybrid Audio Engine:** Procedural Web Audio API synthesizer for responsive SFX paired with bundled atmospheric MP3 soundtracks in `assets/audio/` for Day Realm, Night Realm, and Boss Chase stages.
+- **PWA & Offline Capable:** Service Worker caching (`sw.js`), Web App Manifest (`manifest.json`), and landscape orientation prompt.
+- **Headless Level Solver:** `node tools/verify-levels.js` (or `tools/verify-parallel.sh` across all CPU cores) runs the real game physics headless to prove every single level is **100% solvable**, including simulated boss chases. Without `FAST=1`, the solver also checks that no level can be cheesed without shifting (`noshift=CHEAT`) and computes tight shift budgets.
 
 ---
 
-## 🤖 AI Disclosure (Transparansi Penggunaan Generative AI)
-Sesuai dengan [itch.io Quality Guidelines](https://itch.io/docs/creators/quality-guidelines), proyek ini secara transparan menyatakan penggunaan alat Generative AI untuk sebagian aset kreatif:
-- **Aset Visual (AI-Assisted):** Ilustrasi latar belakang (*Day/Night Forest & Ruins*), 5 panel komik naratif (`comic_1..5.jpg`), serta sprite boss (`boss_colossus.png`) dibuat dengan bantuan generative AI lalu diproses ulang (*alpha matting*, kalibrasi animasi, dan *post-processing*) agar menyatu dengan game.
-- **Desain Game, Kode & Level (Handcrafted):** Seluruh mesin game, mekanik fisika dualitas, 50 desain level yang diverifikasi oleh solver, sistem UI/HUD, dan efek suara prosedural Web Audio dibuat secara mandiri.
+## 🤖 AI Disclosure
+In accordance with the [itch.io Quality Guidelines](https://itch.io/docs/creators/quality-guidelines), this project transparently discloses its use of Generative AI tools:
+- **Visual Assets (AI-Assisted):** Background illustrations (*Day/Night Forest & Ruins*), the 5 narrative comic panels (`comic_1..5.jpg`), and the boss artwork (`boss_colossus.png`) were created with Generative AI assistance and post-processed (alpha matting, color grading, and animation calibration) for in-game integration.
+- **Game Design, Code & Levels (Handcrafted):** The entire game engine, duality physics, 50 solver-verified level layouts, UI/HUD, touch controls, and procedural Web Audio SFX were designed and built from scratch.
 
 ---
 
-## 📦 Panduan Gitignore & Kebersihan Rilis (Release Workflow)
+## 📦 Project Structure & Release Hygiene
 
-Repositori ini telah dikonfigurasi dengan berkas [.gitignore](file:///var/www/html/shift-game/.gitignore) untuk memastikan lingkungan rilis yang bersih dan siap pakai (*clean release*).
+The repository is configured with [.gitignore](file:///var/www/html/shift-game/.gitignore) to keep releases clean (`*.zip`, `dist/`, `build/`, OS artifacts, and temporary logs are excluded from Git history).
 
-### Berkas yang Diabaikan (.gitignore):
-- **Arsip & Build Output:** `*.zip`, `*.tar.gz`, `dist/`, `build/` (mencegah penumpukan file rilis binary di git history).
-- **File Sistem Operasi:** `.DS_Store`, `Thumbs.db`, `Desktop.ini`.
-- **Pengaturan Editor/IDE:** `.vscode/`, `.idea/`, `*.swp`.
-- **Dependensi & Log Sementara:** `node_modules/`, `*.log`, `tmp/`.
-
-### Berkas Produksi (Tracked Files):
 ```
-├── index.html              # Entry point utama web game
-├── manifest.json           # Konfigurasi PWA & metadata aplikasi
-├── sw.js                   # Service worker untuk mode offline
-├── assets/                 # Aset visual (komik, background, thumbnail, icon)
-│   ├── og-image.jpg        # Open Graph Image & Banner Utama (1200x630)
-│   ├── itch-cover.jpg      # Cover Thumbnail untuk Itch.io (630x500)
-│   ├── comic_1..5.jpg      # Panel cerita & filosofi seni
-│   ├── icon-192 / 512.png  # Ikon PWA
-│   └── favicon.svg         # Favicon browser
-├── src/                    # Seluruh logika permainan (Vanilla ES6)
-│   ├── game.js             # Engine platformer, render loop, touch controls
-│   ├── levels.js           # 50 handcrafted level maps & boss data
-│   ├── audio.js            # Procedural Web Audio synthesizer
-│   ├── profile.js          # Pengaturan profil gamer & kustomisasi
-│   ├── leaderboard.js      # Hall of fame & penyimpanan skor
-│   └── i18n.js             # Sistem bilingual (Indonesia / English)
-└── tools/                  # Script pembantu verifikasi solver level
+├── index.html              # Main HTML5 entry point
+├── manifest.json           # PWA configuration & app metadata
+├── sw.js                   # Service worker for offline caching
+├── assets/                 # Visual & audio assets
+│   ├── og-image.jpg        # Open Graph & banner artwork (1200x630)
+│   ├── itch-cover.jpg      # itch.io cover image (630x500)
+│   ├── boss_colossus.png   # Transparent HD boss sprite
+│   ├── comic_1..5.jpg      # 5-chapter story & philosophy panels
+│   ├── audio/              # Atmospheric MP3 background tracks
+│   ├── icon-192 / 512.png  # PWA icons
+│   └── favicon.svg         # Browser favicon
+├── docs/                   # Up-to-date gameplay screenshots
+├── src/                    # Game source code (Vanilla ES6)
+│   ├── game.js             # Platformer engine, renderer, boss & touch controls
+│   ├── levels.js           # 50 handcrafted level maps & boss definitions
+│   ├── audio.js            # Hybrid Web Audio SFX + BGM controller
+│   ├── profile.js          # Local player profile & avatar customization
+│   ├── leaderboard.js      # All-time & per-level Hall of Fame
+│   └── i18n.js             # Bilingual localization (English / Indonesian)
+└── tools/                  # Headless level solver & asset utilities
 ```
 
-### Verifikasi Kebersihan Sebelum Rilis:
-Sebelum melakukan commit atau rilis versi baru ke GitHub, jalankan:
+### Pre-Release Verification
+Before committing or packaging a new release:
 ```bash
-# 1. Pastikan seluruh level terverifikasi solvable
-node tools/verify-levels.js 1 2 5 10 50
+# 1. Verify levels are solvable
+FAST=1 node tools/verify-levels.js 1 2 5 10 50
 
-# 2. Periksa status repositori bersih dari file sampah
+# 2. Check repository cleanliness
 git status
 ```
